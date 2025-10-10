@@ -1,17 +1,21 @@
 import logo from './logo.svg';
 import './App.css';
-import { BrowserRouter as Routes,Route, Router } from 'react-router-dom';
-import Dashboard from './Components/Dashboard/Dashboard';
-
+// import Dashboard from './Components/Dashboard/Dashboard';
+// import Header from './Components/Header/Header';
+import Login from './Components/Login/Login';
+import { BrowserRouter as Router,Routes, Route } from 'react-router-dom';
+// import Header from '.Components/Header/Header';
+// import CreateNews from './Components/CreateNews/CreateNews';
 function App() {
   return (
     <div>
       <Router>
-        <Header/>
+        {/* <Header/> */}
         <Routes>
-          <Route path='/' element={<Dashboard/>}/>
-          <Route path='/header' element={<Header/>}/>
-
+          {/* <Route path='/' element={<Dashboard/>}/> */}
+          < Route path='/login'  element={<Login/>}/>
+          {/* <Route path='/createnews' element={<CreateNews/>}/> */}
+          
         </Routes>
       </Router>
     </div>

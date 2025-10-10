@@ -1,0 +1,61 @@
+.mainSectionOfLogin{
+    margin-top: 50px;
+display: flex;
+justify-content: center;
+}
+.outerboxOfLoginPage{
+width: 23%;
+border: 1px solid gray;
+padding: 20px;
+
+}
+.titleOfNews{
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+.loginToAccount{
+    text-align: center;
+    margin-bottom: 13px;
+
+}
+.signUp{
+    text-align: center;
+    margin-bottom: 10px;
+
+}
+.continueWith{
+    text-align: center;
+
+}
+.divider{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.orText{
+    padding: 10px;
+}
+.dividerOfLoginPage{
+    width: 50%;
+}
+.inputField{
+    width: 95%;
+    padding: 10px;
+
+}
+.loginButton{
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    background-color: black;
+    color: white;
+
+}
+.textAboutLoginPage{
+    margin-top: 10px;
+
+    text-align: center;
+
+}

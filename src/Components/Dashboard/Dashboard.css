@@ -1,4 +1,52 @@
-.menubarOfHomeSceen{
+.mainSectionOfHomeScreen{
+    width: 80%;
+    margin: auto;
+    /* padding: 0px 40px; */
+}
+.headerSection{
     display: flex;
-    
+    justify-content: space-between;
+    align-items: center ;
+}
+.categoriesOfNews{
+    display: flex;
+    margin-left: 40px;
+    gap:20px;
+    font-family: "Merriweather",serif;
+}
+.iconSection{
+    display: flex;
+    gap:6px;
+}
+.currentDate{
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+.homeScreenMenuBar{
+    display: flex;
+}
+.titleOfNewsApp{
+    font-size: 40px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 600;   
+}
+.categoryType{
+    font-size: 20px;
+
+}
+.dateToday{
+    font-family: "Merriweather",serif;
+
+}
+.e-paper{
+    font-family: "Merriweather",serif;
+    color:#B00020;
+}
+.subscribeButton{
+    padding: 10px 20px;
+    background-color: #B00020;
+    color:#ffffff;
+    border: none;
+    border-radius: 7px;
 }
