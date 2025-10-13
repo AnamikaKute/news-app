@@ -1,20 +1,24 @@
-import logo from './logo.svg';
 import './App.css';
-// import Dashboard from './Components/Dashboard/Dashboard';
-// import Header from './Components/Header/Header';
+import Spinner from './Components/Spinner/Spinner';
+import HomeScreen from './Components/HomeScreen/HomeScreen';  
+import Header from './Components/Header/Header';
 import Login from './Components/Login/Login';
+import CreateNews from './Components/CreateNews/CreateNews';
 import { BrowserRouter as Router,Routes, Route } from 'react-router-dom';
 // import Header from '.Components/Header/Header';
-// import CreateNews from './Components/CreateNews/CreateNews';
 function App() {
   return (
     <div>
       <Router>
-        {/* <Header/> */}
+        <Header/>
         <Routes>
-          {/* <Route path='/' element={<Dashboard/>}/> */}
+          <Route path='/' element={<Spinner/>} />
+            {/* <FadeLoader  loading={true}/> */}
+
+          <Route path='/header' element={<Header/>} />
+          <Route path='/homescreen' element={<HomeScreen/>}/>
           < Route path='/login'  element={<Login/>}/>
-          {/* <Route path='/createnews' element={<CreateNews/>}/> */}
+          <Route path='/createnews' element={<CreateNews/>}/>
           
         </Routes>
       </Router>

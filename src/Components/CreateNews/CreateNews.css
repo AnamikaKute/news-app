@@ -1,0 +1,89 @@
+.mainSectionOfcreateNews{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.createNewsBox{
+
+    width: 30%;
+    margin: auto;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding:20px ;
+    background-color: #ffffff;
+    box-shadow: 2px 3px 4px gray;
+    border: none;
+}
+.inputBox{
+width: 96%;
+padding: 10px;
+}
+.textareaField{
+    width: 100%;
+}
+
+.cancelandSaveButtons{
+    background-color: rgb(159, 4, 4);
+    padding: 8px 15px;
+    color:white;
+    border: none;
+    border-radius: 5px;
+}
+.buttonSection{
+    display: flex;
+    justify-content: end;
+    gap:10px;
+}
+.buttonsSection{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+.likeAndDislikeBtn{
+    display: flex;
+    gap: 10px;
+}
+.likeButton{
+    padding: 9px 15px;
+    background-color:cornflowerblue ;
+    color: white;
+    border: none;
+border-radius: 5px;
+
+}
+.dislikeButton{
+    padding: 9px 15px;
+background-color: rgb(195, 22, 22);
+    color: white;
+    border: none;
+border-radius: 5px;
+
+}
+.editButton{
+    padding: 9px 15px;
+background-color: green;
+    color: white;
+    border: none;
+border-radius: 5px;
+
+}
+.deleteButton{
+    padding: 9px 15px;
+    color: white;
+background-color:rgb(111, 34, 166);
+    border: none;
+border-radius: 5px;
+}
+.imageLoader{
+/* appearance: none; */
+    /* background-color: initial; */
+    /* cursor: default; */
+    /* align-items: baseline; */
+    /* color: inherit; */
+    /* text-align: start !important; */
+    /* text-overflow: ellipsis !important; */
+    /* padding: initial; */
+    /* border: initial; */
+    /* white-space: pre; */
+}
